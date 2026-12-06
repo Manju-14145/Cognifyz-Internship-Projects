@@ -1,0 +1,172 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand{
+    font-weight:bold;
+    font-size:28px;
+}
+
+.nav-link{
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd43b !important;
+}
+
+/* Hero Section */
+.hero{
+    padding:100px 20px;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+    animation:fadeDown 1s;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.hero .btn{
+    padding:12px 30px;
+    border-radius:30px;
+    transition:.4s;
+}
+
+.hero .btn:hover{
+    transform:scale(1.08);
+}
+
+/* Cards */
+.feature-card,
+.register-card{
+    border:none;
+    border-radius:20px;
+    transition:.4s;
+    margin-bottom:25px;
+}
+
+.feature-card:hover,
+.register-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.card{
+    border-radius:20px;
+}
+
+/* Form */
+.form-control{
+    border-radius:10px;
+}
+
+.form-control:focus{
+    border-color:#667eea;
+    box-shadow:0 0 10px rgba(102,126,234,.5);
+}
+
+/* Buttons */
+.btn{
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Table */
+.table{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.table-hover tbody tr:hover{
+    background:#f2f2f2;
+}
+
+/* Footer */
+footer{
+    margin-top:50px;
+}
+
+/* Animation */
+@keyframes fadeDown{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.hero h1{
+    font-size:35px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+    padding:60px 15px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.btn{
+    width:100%;
+    margin-top:10px;
+}
+
+.table{
+    font-size:14px;
+}
+
+}

@@ -1,0 +1,574 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        skyblue,
+        #e8f8ff
+    );
+
+    min-height:100vh;
+
+}
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+
+nav{
+
+    background:maroon;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 60px;
+
+}
+
+
+
+nav h2{
+
+    font-size:26px;
+
+    letter-spacing:1px;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+
+
+nav ul li{
+
+    margin-left:25px;
+
+}
+
+
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+nav ul li a:hover,
+nav ul li a.active{
+
+    color:skyblue;
+
+}
+
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
+
+.hero{
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+
+
+.hero h1{
+
+    color:maroon;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hero p{
+
+    font-size:20px;
+
+    color:#333;
+
+}
+
+
+
+/* Buttons */
+
+
+.btn{
+
+    display:inline-block;
+
+    background:maroon;
+
+    color:white;
+
+    padding:12px 30px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    margin-top:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+    background:#600000;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+
+.container h1{
+
+    color:maroon;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+/* =========================
+   FORM BOX
+========================= */
+
+
+.form-box{
+
+    width:420px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.2);
+
+}
+
+
+
+.form-box h2{
+
+    text-align:center;
+
+    color:maroon;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+/* =========================
+   INPUTS
+========================= */
+
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:12px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:7px;
+
+    font-size:16px;
+
+}
+
+
+
+input:focus,
+textarea:focus{
+
+    border:2px solid skyblue;
+
+    outline:none;
+
+}
+
+
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:maroon;
+
+    color:white;
+
+    border:none;
+
+    border-radius:7px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#600000;
+
+}
+
+
+
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+
+#message{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* =========================
+   POSTS DISPLAY
+========================= */
+
+
+#postList{
+
+    width:90%;
+
+    max-width:800px;
+
+    margin-top:30px;
+
+}
+
+
+
+
+.post-card{
+
+    background:white;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    border-left:6px solid maroon;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+
+
+.post-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.post-card h3{
+
+    color:maroon;
+
+    font-size:25px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.post-card p{
+
+    color:#333;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+}
+
+
+
+.post-card small{
+
+    color:#555;
+
+}
+
+
+
+
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+
+.delete-btn{
+
+    background:red;
+
+    width:auto;
+
+    padding:8px 20px;
+
+}
+
+
+
+.delete-btn:hover{
+
+    background:darkred;
+
+}
+
+
+
+
+
+/* =========================
+   CARDS
+========================= */
+
+
+.features{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    width:300px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+
+.card h3{
+
+    color:maroon;
+
+}
+
+
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer{
+
+    background:maroon;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+}
+
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media(max-width:768px){
+
+
+    nav{
+
+        flex-direction:column;
+
+        padding:20px;
+
+    }
+
+
+
+    nav ul{
+
+        margin-top:15px;
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+
+
+    nav ul li{
+
+        margin:10px;
+
+    }
+
+
+
+    .form-box{
+
+        width:95%;
+
+    }
+
+
+
+    .hero h1{
+
+        font-size:30px;
+
+    }
+
+
+}

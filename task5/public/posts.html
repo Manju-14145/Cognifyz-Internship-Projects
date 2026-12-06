@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Post - Cognifyz</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav>
+
+    <h2>
+        Cognifyz Technologies Pvt Ltd
+    </h2>
+
+
+    <ul>
+
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+
+
+        <li>
+            <a href="posts.html" class="active">
+                Create Post
+            </a>
+        </li>
+
+
+        <li>
+            <a href="allPosts.html">
+                All Posts
+            </a>
+        </li>
+
+
+        <li>
+            <a href="index.html" id="logoutBtn">
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+
+<!-- Welcome Section -->
+
+
+<div class="container">
+
+
+    <h1>
+        Welcome
+    </h1>
+
+
+    <p>
+        Create your new post here.
+    </p>
+
+
+</div>
+
+
+
+
+
+<!-- Create Post Form -->
+
+
+<div class="container">
+
+
+    <div class="form-box">
+
+
+        <h2>
+            Create New Post
+        </h2>
+
+
+
+        <form id="postForm">
+
+
+            <input
+
+                type="text"
+
+                id="title"
+
+                placeholder="Enter Post Title"
+
+                required
+
+            >
+
+
+
+
+            <textarea
+
+                id="description"
+
+                rows="6"
+
+                placeholder="Write your post description"
+
+                required
+
+            ></textarea>
+
+
+
+
+            <button type="submit">
+
+                Create Post
+
+            </button>
+
+
+
+        </form>
+
+
+
+        <p id="message"></p>
+
+
+
+        <br>
+
+
+
+        <a href="allPosts.html" class="btn">
+
+            View All Posts
+
+        </a>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<script src="js/posts.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#11998e,#38ef7d);
+        }
+
+        .container{
+            width:420px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,.3);
+            text-align:center;
+        }
+
+        h2{
+            color:green;
+            margin-bottom:20px;
+        }
+
+        p{
+            font-size:18px;
+            margin:12px 0;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            margin-top:20px;
+            background:green;
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkgreen;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎉 Registration Successful</h2>
+
+<p><strong>Full Name:</strong> <%= fullname %></p>
+
+<p><strong>Email:</strong> <%= email %></p>
+
+<p><strong>Phone Number:</strong> <%= phone %></p>
+
+<form action="/" method="GET">
+    <button type="submit">
+        Back to Registration
+    </button>
+</form>
+
+</div>
+
+</body>
+</html>
